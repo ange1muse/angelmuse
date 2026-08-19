@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AngelMuse</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #111;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: white;
+      height: 70px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 10px 20px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+      color: #e60023;
+    }
+
+    .home {
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .search {
+      flex: 1;
+      max-width: 700px;
+      background: #f1f1f1;
+      border-radius: 25px;
+      padding: 13px 20px;
+      border: none;
+      outline: none;
+      font-size: 15px;
+    }
+
+    .profile {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #ddd;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    /* Main */
+    main {
+      padding: 25px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 28px;
+    }
+
+    /* Masonry */
+    .gallery {
+      columns: 5 220px;
+      column-gap: 18px;
+    }
+
+    .pin {
+      break-inside: avoid;
+      margin-bottom: 18px;
+      position: relative;
+      cursor: pointer;
+    }
+
+    .pin img {
+      width: 100%;
+      display: block;
+      border-radius: 18px;
+      transition: transform 0.2s;
+    }
+
+    .pin:hover img {
+      transform: scale(1.02);
+    }
+
+    .save {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: #e60023;
+      color: white;
+      border: none;
+      border-radius: 22px;
+      padding: 10px 15px;
+      font-weight: bold;
+      cursor: pointer;
+      opacity: 0;
+      transition: 0.2s;
+    }
+
+    .pin:hover .save {
+      opacity: 1;
+    }
+
+    .title {
+      font-weight: bold;
+      margin-top: 8px;
+      font-size: 14px;
+    }
+
+    /* Mobile */
+    @media (max-width: 700px) {
+      header {
+        gap: 10px;
+        padding: 10px;
+      }
+
+      .logo {
+        font-size: 20px;
+      }
+
+      .home {
+        display: none;
+      }
+
+      .search {
+        min-width: 0;
+      }
+
+      main {
+        padding: 12px;
+      }
+
+      .gallery {
+        columns: 2 150px;
+        column-gap: 10px;
+      }
+
+      .pin {
+        margin-bottom: 10px;
+      }
+
+      .pin img {
+        border-radius: 12px;
+      }
+
+      h1 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">AngelMuse</div>
+
+    <div class="home">Home</div>
+
+    <input
+      class="search"
+      type="text"
+      placeholder="Search for ideas..."
+      id="search"
+    >
+
+    <div class="profile">A</div>
+  </header>
+
+  <main>
+    <h1>Discover your inspiration ✨</h1>
+
+    <div class="gallery" id="gallery">
+
+      <div class="pin">
+        <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=800&q=80">
+        <button class="save">Save</button>
+        <div class="title">Nature inspiration</div>
+      </div>
+
+      <div class="pin">
+        <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=800&q=80">
+        <button class="save">Save</button>
+        <div class="title">Fashion ideas</div>
+      </div>
+
+      <div class="pin">
+        <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=800&q=80">
+        <button class="save">Save</button>
+        <div class="title">Dreamy interiors</div>
+      </div>
+
+      <div class="pin">
+        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=80">
+        <button class="save">Save</button>
+        <div class="title">Jewelry inspiration</div>
+      </div>
+
+      <div class="pin">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80">
+        <button class="save">Save</button>
+        <div class="title">Style inspiration</div>
+      </div>
+
+      <div class="pin">
+        <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=80">
+        <button class="save">Save</button>
+        <div class="title">Travel dreams</div>
+      </div>
+
+      <div class="pin">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80">
+        <button class="save">Save</button>
+        <div class="title">Coffee aesthetic</div>
+      </div>
+
+      <div class="pin">
+        <img src="https://images.unsplash.com/photo-1529139574466-a
